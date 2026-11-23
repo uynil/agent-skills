@@ -64,6 +64,15 @@ Odoo 的自动测试、UAT 验收、两阶段 PR 和生产部署继续由项目�
 | --- | --- |
 | [agy](skills/agy/SKILL.md) | 调用已安装、已登录的本地 agy CLI，委派任务并保存结果 |
 | [merrill-clock-investing](skills/merrill-clock-investing/SKILL.md) | 按增长和通胀判断经济周期，整理有来源的资产配置分析 |
+| [storage-analyzer](skills/storage-analyzer/SKILL.md) | 分析 macOS 和 Windows 磁盘占用，生成交互报告和清理建议 |
+
+`storage-analyzer` 在个人仓库中的安装或更新命令为：
+
+```bash
+npx --yes github:uynil/agent-skills#main add storage-analyzer --target "$HOME/.agents/skills" --force
+```
+
+该技能需要 Python 3。脚本、资源和平台状态见上表中的技能说明。
 
 ## 仓库维护命令
 

@@ -1,6 +1,6 @@
 {
   "name": "@uynil/agent-skills",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Agent Skills repository compatible with agent-skills-cli.",
   "type": "module",
   "bin": {
